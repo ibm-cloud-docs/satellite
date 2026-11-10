@@ -3,7 +3,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-10-29"
+lastupdated: "2026-11-09"
 
 keywords: satellite cli reference, satellite commands, satellite cli, satellite reference
 
@@ -57,7 +57,7 @@ View and manage Satellite access control lists (ACLs).
 Create an ACL.
 
 ```sh
-ibmcloud sat acl create --name NAME --subnet SUBNET [--subnet SUBNET ...] [--endpoint ENDPOINT ...] [-q] (--connector-id ID | --location LOCATION)
+ibmcloud sat acl create --name NAME (--subnet SUBNET ...) [--endpoint ENDPOINT ...] [-q] (--connector-id ID | --location LOCATION)
 ```
 
 #### Command options
@@ -102,7 +102,7 @@ ibmcloud sat acl create --name NAME --subnet SUBNET --connector-id ID
 Add one or more enabled endpoints to an ACL.
 
 ```sh
-ibmcloud sat acl endpoint add --acl-id ID --endpoint ENDPOINT [--endpoint ENDPOINT ...] [-q] (--connector-id ID | --location LOCATION)
+ibmcloud sat acl endpoint add --acl-id ID (--endpoint ENDPOINT ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
 #### Command options
@@ -209,7 +209,7 @@ ibmcloud sat acl endpoint ls --acl-id ID --connector-id ID
 Remove one or more enabled endpoints from an ACL.
 
 ```sh
-ibmcloud sat acl endpoint rm --acl-id ID --endpoint ENDPOINT [--endpoint ENDPOINT ...] [-q] (--connector-id ID | --location LOCATION)
+ibmcloud sat acl endpoint rm --acl-id ID (--endpoint ENDPOINT ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
 #### Command options
@@ -394,7 +394,7 @@ ibmcloud sat acl rm --acl-id ID --connector-id ID
 Add one or more subnets to an ACL.
 
 ```sh
-ibmcloud sat acl subnet add --acl-id ID --subnet SUBNET [--subnet SUBNET ...] [-q] (--connector-id ID | --location LOCATION)
+ibmcloud sat acl subnet add --acl-id ID (--subnet SUBNET ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
 #### Command options
@@ -459,7 +459,7 @@ ibmcloud sat acl subnet help
 Remove one or more subnets from an ACL.
 
 ```sh
-ibmcloud sat acl subnet rm --acl-id ID --subnet SUBNET [--subnet SUBNET ...] [-q] (--connector-id ID | --location LOCATION)
+ibmcloud sat acl subnet rm --acl-id ID (--subnet SUBNET ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
 #### Command options
@@ -1960,7 +1960,7 @@ View and manage Satellite cluster groups. Cluster groups are used to subscribe c
 Add a cluster to your cluster group. The cluster can run in your Satellite location or in IBM Cloud. To add a cluster that runs in IBM Cloud, you must first register the cluster with Satellite Config.
 
 ```sh
-ibmcloud sat group attach --cluster CLUSTER [--cluster CLUSTER ...] --group GROUP [-q]
+ibmcloud sat group attach (--cluster CLUSTER ...) --group GROUP [-q]
 ```
 
 #### Command options
@@ -2032,7 +2032,7 @@ ibmcloud sat group create --name NAME
 Removes one or more clusters from your Satellite cluster group and deletes the Kubernetes resources that were managed by the group's subscriptions.
 
 ```sh
-ibmcloud sat group detach --cluster CLUSTER [--cluster CLUSTER ...] --group GROUP [-f] [-q]
+ibmcloud sat group detach (--cluster CLUSTER ...) --group GROUP [-f] [-q]
 ```
 
 #### Command options
@@ -2784,7 +2784,7 @@ ibmcloud sat location dns ls --location LOCATION
 Set a subdomain for the hosts assigned to the control plane in a Satellite location.
 
 ```sh
-ibmcloud sat location dns register --ip IP [--ip IP ...] --location LOCATION [--output OUTPUT] [-q]
+ibmcloud sat location dns register (--ip IP ...) --location LOCATION [--output OUTPUT] [-q]
 ```
 
 #### Command options
@@ -3653,7 +3653,7 @@ ibmcloud sat storage assignment update --assignment ASSIGNMENT
 Create a custom Satellite storage class.
 
 ```sh
-ibmcloud sat storage config class add --config-name NAME --name NAME --param PARAM [--param PARAM ...] [-q]
+ibmcloud sat storage config class add --config-name NAME --name NAME (--param PARAM ...) [-q]
 ```
 
 #### Command options
@@ -3956,7 +3956,7 @@ ibmcloud sat storage config param help
 Set the configuration and secret parameters of a Satellite storage configuration.
 
 ```sh
-ibmcloud sat storage config param set --config CONFIG --param PARAM [--param PARAM ...] [--apply] [-f] [-q]
+ibmcloud sat storage config param set --config CONFIG (--param PARAM ...) [--apply] [-f] [-q]
 ```
 
 #### Command options
@@ -4199,7 +4199,7 @@ View and manage Satellite subscriptions to deploy Kubernetes configuration files
 Create a Satellite subscription for clusters. After you create the subscription, the associated Satellite configuration version is automatically deployed to the subscribed clusters.
 
 ```sh
-ibmcloud sat subscription create --config CONFIG --group GROUP [--group GROUP ...] --name NAME [-q] (--auth-required --gitref GITREF --gitref-type TYPE --path PATH --repository REPOSITORY | --version VERSION)
+ibmcloud sat subscription create --config CONFIG (--group GROUP ...) --name NAME [-q] (--auth-required --gitref GITREF --gitref-type TYPE --path PATH --repository REPOSITORY | --version VERSION)
 ```
 
 #### Command options
