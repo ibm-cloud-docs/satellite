@@ -66,6 +66,11 @@ toc:
           - reqs-host-network.md
           - reqs-host-network-outbound.md
           - topicgroup:
+              label: Host outbound connectivity for Chennai
+              topics:
+              - reqs-host-rhcos-outbound-che.md
+              - reqs-host-lal-outbound-che.md
+          - topicgroup:
               label: Host outbound connectivity for Dallas
               topics:
               - reqs-host-rhcos-outbound-dal.md

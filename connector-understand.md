@@ -3,7 +3,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-09-21"
+lastupdated: "2026-12-02"
 
 keywords: satellite, connector, agent
 
@@ -66,6 +66,11 @@ To pull the {{site.data.keyword.satelliteshort}} Connector agent image, you must
 - Protocol and ports: HTTPS 443 
 
 The {{site.data.keyword.satelliteshort}} Connector agent that runs in your environment needs public outbound connectivity to {{site.data.keyword.cloud_notm}}. This can be direct public access or via a proxy. There is no requirement for public inbound access. See the [Configuring a proxy for your {{site.data.keyword.satelliteshort}} Connector](/docs/satellite?topic=satellite-connector-agent-path) for more information about using a proxy. The list of endpoints, including URLs and IP Addresses, that must be outbound accessible depends on the region you specified when creating the {{site.data.keyword.satelliteshort}} Connector. See the entry for your region in the following list.
+
+Chennai
+:    * Destination IP addresses: 169.38.12.69, 169.38.16.1, 169.38.8.149
+     * Destination hostnames: `c-01-ws.in-che.link.satellite.cloud.ibm.com`, `api.link.satellite.cloud.ibm.com`, `iam.cloud.ibm.com`
+     * Protocol and ports: HTTPS 443
 
 Dallas
 :    * Destination IP addresses: 169.46.88.106, 169.61.31.178, 169.61.156.226

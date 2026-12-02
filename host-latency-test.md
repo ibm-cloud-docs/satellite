@@ -3,7 +3,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-27"
+lastupdated: "2026-12-02"
 
 keywords: satellite, hybrid, multicloud
 
@@ -43,6 +43,9 @@ Test the latency between your hosts and their managing [{{site.data.keyword.clou
 1. In your infrastructure provider, log in to a host machine that you want to add to a {{site.data.keyword.satelliteshort}} location. For example, use Secure Shell (SSH) to connect to the machine from a command line.
 
 2. Note the IP addresses for the {{site.data.keyword.cloud_notm}} region that you want to test
+
+    Chennai
+    :   169.38.8.166, 169.38.12.116, 169.38.17.204
 
     Dallas
     :   52.117.39.146, 169.48.134.66, 169.63.36.210

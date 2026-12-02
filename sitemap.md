@@ -3,7 +3,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 keywords: satellite, sitemap, IBM Cloud satellite, getting started, data, cloud
 subcollection: satellite
@@ -204,6 +204,12 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 
 [{{site.data.keyword.satellitelong_notm}} release notes](/docs/satellite?topic=satellite-satellite-relnotes#satellite-relnotes)
+
+* [December 2026](/docs/satellite?topic=satellite-satellite-relnotes#satellite-dec26)
+
+    * [02 December 2026](/docs/satellite?topic=satellite-satellite-relnotes#satellite-dec0226)
+
+        * New! Chennai location
 
 * [November 2026](/docs/satellite?topic=satellite-satellite-relnotes#satellite-nov26)
 
@@ -766,6 +772,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
     * [Deciding whether to enable Red Hat CoreOS support for your location](/docs/satellite?topic=satellite-infrastructure-plan#enable-coreos-loc)
 
+* [Encrypting cluster secrets with KMS](/docs/satellite?topic=satellite-infrastructure-plan#kms-support)
+
 * [Infrastructure credentials](/docs/satellite?topic=satellite-infrastructure-plan#sat-infra-creds)
 
     * [AWS credentials](/docs/satellite?topic=satellite-infrastructure-plan#sat-infra-creds-aws)
@@ -827,6 +835,15 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 * [Outbound connectivity requirements for {{site.data.keyword.satelliteshort}} Connector](/docs/satellite?topic=satellite-reqs-host-network#reqs-connector-outbound)
 
 [Outbound connectivity requirements for {{site.data.keyword.satelliteshort}} hosts](/docs/satellite?topic=satellite-reqs-host-network-outbound#reqs-host-network-outbound)
+
+
+### Host outbound connectivity for Chennai
+{: #sitemap_host_outbound_connectivity_for_chennai}
+
+
+[CoreOS enabled locations in Chennai](/docs/satellite?topic=satellite-reqs-host-rhcos-outbound-che#reqs-host-rhcos-outbound-che)
+
+[CoreOS enabled locations with reduced firewall in Chennai](/docs/satellite?topic=satellite-req-minimum-outbound-che#req-minimum-outbound-che)
 
 
 ### Host outbound connectivity for Dallas
@@ -3359,6 +3376,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 * [Version 1.2](/docs/satellite?topic=satellite-cl-connector-windows-agent#connector-windows-agent-1.2-change-log)
 
+    * [Version 1.2.3, released 06 Nov 2026](/docs/satellite?topic=satellite-cl-connector-windows-agent#connector-windows-agent-1.2.3-change-log)
+
     * [Version 1.2.2, released 30 Apr 2026](/docs/satellite?topic=satellite-cl-connector-windows-agent#connector-windows-agent-1.2.2-change-log)
 
     * [Version 1.2.1, released 16 Sep 2025](/docs/satellite?topic=satellite-cl-connector-windows-agent#connector-windows-agent-1.2.1-change-log)
@@ -3486,8 +3505,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
     * [02 February 2024, Version 2.2 - Revision 18](/docs/satellite?topic=satellite-cl-storage-templates-ibm-object-storage-plugin#cl-storage-templates-ibm-object-storage-plugin-2.2-18)
 
-    * [27 November 2023, Version 2.2 - Revision 17](/docs/satellite?topic=satellite-cl-storage-templates-ibm-object-storage-plugin#cl-storage-templates-ibm-object-storage-plugin-2.2-17)
-
 [`ibm-spectrum-fusion` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-ibm-spectrum-fusion#cl-storage-templates-ibm-spectrum-fusion)
 
 * [Version 2.4.0](/docs/satellite?topic=satellite-cl-storage-templates-ibm-spectrum-fusion#cl-storage-templates-ibm-spectrum-fusion-2.4.0)
@@ -3531,12 +3548,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [16 February 2024, Version 5.1 - Revision 3](/docs/satellite?topic=satellite-cl-storage-templates-ibm-vpc-block-csi-driver#cl-storage-templates-ibm-vpc-block-csi-driver-5.1-3)
 
     * [25 January 2024, Version 5.1 - Revision 2](/docs/satellite?topic=satellite-cl-storage-templates-ibm-vpc-block-csi-driver#cl-storage-templates-ibm-vpc-block-csi-driver-5.1-2)
-
-    * [27 November 2023, Version 5.1 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-ibm-vpc-block-csi-driver#cl-storage-templates-ibm-vpc-block-csi-driver-5.1-1)
-
-* [Version 5.0](/docs/satellite?topic=satellite-cl-storage-templates-ibm-vpc-block-csi-driver#cl-storage-templates-ibm-vpc-block-csi-driver-5.0)
-
-    * [27 November 2023, Version 5.0 - Revision 15](/docs/satellite?topic=satellite-cl-storage-templates-ibm-vpc-block-csi-driver#cl-storage-templates-ibm-vpc-block-csi-driver-5.0-15)
 
 [`local-storage-operator` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-local-storage-operator#cl-storage-templates-local-storage-operator)
 
@@ -3612,8 +3623,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
     * [25 January 2024, Version 22.10 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-22.10-12)
 
-    * [27 November 2023, Version 22.10 - Revision 11](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-22.10-11)
-
     * [24 June 2025, Version 22.04 - Revision 29](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-22.04-29)
 
     * [28 April 2025, Version 22.04 - Revision 28](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-22.04-28)
@@ -3623,8 +3632,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [05 June 2024, Version 22.04 - Revision 26](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-22.04-26)
 
     * [25 January 2024, Version 22.04 - Revision 25](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-22.04-25)
-
-    * [27 November 2023, Version 22.04 - Revision 24](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-22.04-24)
 
 [`netapp-ontap-san` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san)
 
@@ -3680,8 +3687,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
     * [25 January 2024, Version 22.10 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-22.10-12)
 
-    * [27 November 2023, Version 22.10 - Revision 11](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-22.10-11)
-
     * [24 June 2025, Version 22.04 - Revision 29](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-22.04-29)
 
     * [28 April 2025, Version 22.04 - Revision 28](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-22.04-28)
@@ -3691,8 +3696,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [05 June 2024, Version 22.04 - Revision 26](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-22.04-26)
 
     * [25 January 2024, Version 22.04 - Revision 25](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-22.04-25)
-
-    * [27 November 2023, Version 22.04 - Revision 24](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-22.04-24)
 
 [`netapp-trident` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-netapp-trident#cl-storage-templates-netapp-trident)
 
@@ -3958,17 +3961,11 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
     * [25 January 2024, Version 4.12 - Revision 9](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.12-9)
 
-    * [27 November 2023, Version 4.12 - Revision 8](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.12-8)
-
     * [07 March 2024, Version 4.11 - Revision 15](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.11-15)
 
     * [16 February 2024, Version 4.11 - Revision 14](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.11-14)
 
     * [25 January 2024, Version 4.11 - Revision 13](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.11-13)
-
-    * [27 November 2023, Version 4.11 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.11-12)
-
-    * [27 November 2023, Version 4.10 - Revision 23](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.10-23)
 
 [`odf-remote` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote)
 
@@ -4204,17 +4201,11 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
     * [25 January 2024, Version 4.12 - Revision 9](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.12-9)
 
-    * [27 November 2023, Version 4.12 - Revision 8](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.12-8)
-
     * [07 March 2024, Version 4.11 - Revision 15](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.11-15)
 
     * [16 February 2024, Version 4.11 - Revision 14](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.11-14)
 
     * [25 January 2024, Version 4.11 - Revision 13](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.11-13)
-
-    * [27 November 2023, Version 4.11 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.11-12)
-
-    * [27 November 2023, Version 4.10 - Revision 23](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.10-23)
 
 [`ridge-csi-driver` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-ridge-csi-driver#cl-storage-templates-ridge-csi-driver)
 

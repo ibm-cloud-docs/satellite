@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-10-29"
+lastupdated: "2026-12-02"
 
 
 keywords: change log, version history, netapp-ontap-nas
@@ -192,13 +192,6 @@ Review the version history for `netapp-ontap-nas`.
 - Resolves the following CVEs: [CVE-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446){: external}, [CVE-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817){: external}, [CVE-2023-5678](https://nvd.nist.gov/vuln/detail/cve-2023-5678){: external}, [CVE-2023-5981](https://nvd.nist.gov/vuln/detail/cve-2023-5981){: external}, [CVE-2023-39615](https://nvd.nist.gov/vuln/detail/cve-2023-39615){: external}, and [CVE-2023-7104](https://nvd.nist.gov/vuln/detail/cve-2023-7104){: external}.
 
 
-### 27 November 2023, Version 22.10 - Revision 11
-{: #cl-storage-templates-netapp-ontap-nas-22.10-11}
-
-- Resolves the following CVEs: [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-40217](https://nvd.nist.gov/vuln/detail/cve-2023-40217){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updates the UBI to version `8.9-1029`.
-
-
 
 
 ### 24 June 2025, Version 22.04 - Revision 29
@@ -231,10 +224,3 @@ Review the version history for `netapp-ontap-nas`.
 {: #cl-storage-templates-netapp-ontap-nas-22.04-25}
 
 - Resolves the following CVEs: [CVE-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446){: external}, [CVE-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817){: external}, [CVE-2023-5678](https://nvd.nist.gov/vuln/detail/cve-2023-5678){: external}, [CVE-2023-5981](https://nvd.nist.gov/vuln/detail/cve-2023-5981){: external}, [CVE-2023-39615](https://nvd.nist.gov/vuln/detail/cve-2023-39615){: external}, and [CVE-2023-7104](https://nvd.nist.gov/vuln/detail/cve-2023-7104){: external}.
-
-
-### 27 November 2023, Version 22.04 - Revision 24
-{: #cl-storage-templates-netapp-ontap-nas-22.04-24}
-
-- Resolves the following CVEs: [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-40217](https://nvd.nist.gov/vuln/detail/cve-2023-40217){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updates the UBI to version `8.9-1029`.

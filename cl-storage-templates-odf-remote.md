@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-10-29"
+lastupdated: "2026-12-02"
 
 
 keywords: change log, version history, odf-remote
@@ -833,14 +833,6 @@ Review the version history for `odf-remote`.
 - fixed uninstallation issues 
 
 
-### 27 November 2023, Version 4.12 - Revision 8
-{: #cl-storage-templates-odf-remote-4.12-8}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}, and [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}.
-- Updates the UBI to version `8.9-1029`.
-- Updates Go to version `1.20.11`.
-
-
 
 
 ### 07 March 2024, Version 4.11 - Revision 15
@@ -866,21 +858,3 @@ Review the version history for `odf-remote`.
 - Updates the UBI to version `8.9-1029`.
 - Updates Go to version `1.20.11`.
 - fixed uninstallation issues 
-
-
-### 27 November 2023, Version 4.11 - Revision 12
-{: #cl-storage-templates-odf-remote-4.11-12}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}, and [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}.
-- Updates the UBI to version `8.9-1029`.
-- Updates Go to version `1.20.11`.
-
-
-
-
-### 27 November 2023, Version 4.10 - Revision 23
-{: #cl-storage-templates-odf-remote-4.10-23}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}, and [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}.
-- Updates the UBI to version `8.9-1029`.
-- Updates Go to version `1.20.11`.

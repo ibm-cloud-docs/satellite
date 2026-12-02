@@ -3,7 +3,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-27"
+lastupdated: "2026-12-02"
 
 keywords: satellite, hybrid, multicloud, IBM Cloud regions, Satellite locations, cloud management, latency, control plane
 
@@ -27,6 +27,7 @@ Red Hat CoreOS is available in all supported {{site.data.keyword.satelliteshort}
 
 | Geography | Country | Multizone Metro | Location | Region | Zone |
 | --- | --- | --- | --- | --- | --- |
+| Asia Pacific | India | Chennai `‡` | `che` | `in-che` | `in-che-1`  \n `in-che-2`  \n `in-che-3`|
 | Asia Pacific | Australia | Sydney | `syd` | `au-syd` | `au-syd-1`  \n `au-syd-2`  \n `au-syd-3`|
 | Asia Pacific | Japan | Tokyo | `tok` | `jp-tok` | `jp-tok-1`  \n `jp-tok-2`  \n `jp-tok-3`|
 | Asia Pacific | Japan | Osaka | `osa` | `jp-osa` | `jp-osa-1`  \n `jp-osa-2`  \n `jp-osa-3`|
@@ -40,6 +41,8 @@ Red Hat CoreOS is available in all supported {{site.data.keyword.satelliteshort}
 {: caption="Supported {{site.data.keyword.cloud_notm}} regions." caption-side="bottom"}
 
 `†` EU Cloud Certified Locations are managed from the Frankfurt region. To order these, ensure you choose `fra` as the value for the `--managed-from` option.
+
+`‡` Only Red Hat CoreOS enabled locations are supported in the Chennai region. Key management service (KMS) is not supported in the Chennai region.
 
 ## {{site.data.keyword.cloud_notm}} regions for {{site.data.keyword.satelliteshort}} FAQs
 {: #understand-supported-regions}

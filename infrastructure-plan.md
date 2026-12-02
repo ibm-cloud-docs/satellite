@@ -3,7 +3,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-09-11"
+lastupdated: "2026-12-02"
 
 keywords: satellite, hybrid, multicloud, plan infrastructure for satellite, satellite infrastructure, satellite supported os, satellite supported providers, satellite third party hosts
 
@@ -105,11 +105,17 @@ The following table shows the features that are available only in Red Hat CoreOS
 
 To verify if you location is enabled for Red Hat CoreOS, see [Is my location enabled for Red Hat CoreOS](/docs/satellite?topic=satellite-locations#verify-coreos-location).
 
-The bring your own key (BYOK) or keep your own key (KYOK) feature is supported in CoreOS enabled locations on {{site.data.keyword.openshiftshort}} 4.13 and later, on both RHEL and RHCOS hosts. This feature encrypts cluster secrets only and is not available during cluster or worker pool creation. Enable it after cluster or worker pool creation by running the `ibmcloud oc kms enable` command. This feature cannot be disabled once enabled.
+The bring your own key (BYOK) or keep your own key (KYOK) feature is supported in CoreOS enabled locations on {{site.data.keyword.openshiftshort}} 4.13 and later, on both RHEL and RHCOS hosts. This feature encrypts cluster secrets only and is not available during cluster or worker pool creation. Enable it after cluster or worker pool creation by running the `ibmcloud oc kms enable` command. This feature cannot be disabled once enabled. KMS is not supported in locations that are managed from the Chennai (`in-che`) region.
 {: note}
 
+## Encrypting cluster secrets with KMS
+{: #kms-support}
+  
+Protect Kubernetes secrets by enabling a key management service (KMS) provider with a root key you control.
+{: shortdesc}
 
-
+KMS is supported in CoreOS enabled locations on {{site.data.keyword.openshiftshort}} 4.13 and later, except in locations that are managed from the Chennai (`in-che`) region. For more information about setting up KMS, see [Protecting sensitive information in your cluster](/docs/containers?topic=containers-encryption).
+  
 ## Infrastructure credentials
 {: #sat-infra-creds}
 
