@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-05-01"
+lastupdated: "2026-12-02"
 
 
 keywords: satellite, connector, agent, windows, change log, version history
@@ -25,6 +25,13 @@ Only the most recent version of the Connector Windows agent is supported and has
 
 ## Version 1.2
 {: #connector-windows-agent-1.2-change-log}
+
+### Version 1.2.3, released 06 Nov 2026
+{: #connector-windows-agent-1.2.3-change-log}
+
+- Upgrades Node.js to version 24.
+- Fixes security vulnerabilities.
+- sha512sum: c883fb5f11a063591c29b0f736bba84681c01784dcf1e57917bfa974e94f6bbb43ab8a98b1aa39c0d35245ee0556ac0ec8efdc1a9ddf54d77b94100d86feec4c
 
 
 ### Version 1.2.2, released 30 Apr 2026

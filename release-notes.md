@@ -3,7 +3,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-02"
 
 keywords: satellite, hybrid, multicloud, release notes, changes, IBM Cloud satellite, updates, storage templates, connector agent
 
@@ -21,6 +21,16 @@ content-type: release-note
 
 Review the latest changes to the {{site.data.keyword.satellitelong_notm}} documentation, including storage template updates, connector agent versions, and new features.
 {: shortdesc}
+
+## December 2026
+{: #satellite-dec26}
+
+### 02 December 2026
+{: #satellite-dec0226}
+{: release-note}
+
+New! Chennai location
+:   You can now create Red Hat CoreOS enabled {{site.data.keyword.satelliteshort}} locations that are managed from the **Chennai** (`che`, `in-che`) [{{site.data.keyword.cloud_notm}} region](/docs/satellite?topic=satellite-sat-regions). Only Red Hat CoreOS enabled locations are supported in the Chennai region. For the outbound connectivity requirements, see [CoreOS enabled locations in Chennai](/docs/satellite?topic=satellite-reqs-host-rhcos-outbound-che) and [CoreOS enabled locations with reduced firewall in Chennai](/docs/satellite?topic=satellite-req-minimum-outbound-che).
 
 ## November 2026
 {: #satellite-nov26}

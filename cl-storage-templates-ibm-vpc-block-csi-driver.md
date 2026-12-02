@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-10-29"
+lastupdated: "2026-12-02"
 
 
 keywords: change log, version history, ibm-vpc-block-csi-driver
@@ -151,30 +151,3 @@ Review the version history for `ibm-vpc-block-csi-driver`.
 - Resolves the following CVEs: [CVE-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446){: external}, [CVE-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817){: external}, and [CVE-2023-5678](https://nvd.nist.gov/vuln/detail/cve-2023-5678){: external}.
 - Updates the UBI to version `8.9-1029`.
 - Updates Go to version `1.20.11`.
-
-
-### 27 November 2023, Version 5.1 - Revision 1
-{: #cl-storage-templates-ibm-vpc-block-csi-driver-5.1-1}
-
-- Updates the UBI to version `8.9-1029`.
-- Updates Go to version `1.20.10`.
-- Fix for snapshot size to reflect actual source volume size 
-- Retry fetching IAM token, if token exchange url is unreachable 
-- Initial release
-- Updated Kubernetes dependency to 1.26
-- `Volumesnapshotclass` supported by `vpc block csi` driver is made as default `snapshotclass`
-- `Priorityclass` added in deployment for controller and node pods
-- Removed `preStop` hook for csi-driver-registrar
-
-
-## Version 5.0
-{: #cl-storage-templates-ibm-vpc-block-csi-driver-5.0}
-
-
-### 27 November 2023, Version 5.0 - Revision 15
-{: #cl-storage-templates-ibm-vpc-block-csi-driver-5.0-15}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}, and [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}.
-- Updates the UBI to version `8.9-1029`.
-- Updates Go to version `1.20.11`.
-- security fix to use correct socket path as SElinux policy modules has been changed and CSI also recommending to use /var/lib/kubelet/plugins/.

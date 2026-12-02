@@ -3,7 +3,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-08-27"
+lastupdated: "2026-12-02"
 
 keywords: satellite, hybrid, multicloud, requirements, outbound, network, allowlist, IBM Cloud Satellite, host network requirements, outbound connectivity
 
@@ -43,6 +43,7 @@ Outbound connectivity host requirements for Non-RHCOS locations
 
 
 Outbound connectivity requirements for Red Hat CoreOS (RHCOS) locations
+- [CoreOS enabled locations in Chennai](/docs/satellite?topic=satellite-reqs-host-rhcos-outbound-che).
 - [CoreOS enabled locations in Dallas](/docs/satellite?topic=satellite-reqs-host-rhcos-outbound-dal).
 - [CoreOS enabled locations in Frankfurt](/docs/satellite?topic=satellite-reqs-host-rhcos-outbound-fra).
 - [CoreOS enabled locations in London](/docs/satellite?topic=satellite-reqs-host-rhcos-outbound-lon).
@@ -59,6 +60,7 @@ Outbound connectivity requirements for Red Hat CoreOS (RHCOS) locations
 
 
 Outbound connectivity requirements for Red Hat CoreOS (RHCOS) locations with reduced firewall
+- [CoreOS enabled locations with reduced firewall in Chennai](/docs/satellite?topic=satellite-req-minimum-outbound-che).
 - [CoreOS enabled locations with reduced firewall in Dallas](/docs/satellite?topic=satellite-req-minimum-outbound-dal).
 - [CoreOS enabled locations with reduced firewall in Frankfurt](/docs/satellite?topic=satellite-req-minimum-outbound-fra).
 - [CoreOS enabled locations with reduced firewall in London](/docs/satellite?topic=satellite-req-minimum-outbound-lon).

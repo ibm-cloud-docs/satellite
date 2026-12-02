@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-10-29"
+lastupdated: "2026-12-02"
 
 
 keywords: change log, version history, ibm-object-storage-plug-in
@@ -201,12 +201,3 @@ Review the version history for `ibm-object-storage-plugin`.
 - Resolves the following CVEs: [CVE-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446){: external}, [CVE-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817){: external}, and [CVE-2023-5678](https://nvd.nist.gov/vuln/detail/cve-2023-5678){: external}.
 - Updates Go to version `1.20.13`.
 - Replaced UBI image with scratch image 
-
-
-### 27 November 2023, Version 2.2 - Revision 17
-{: #cl-storage-templates-ibm-object-storage-plugin-2.2-17}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-4016](https://nvd.nist.gov/vuln/detail/cve-2023-4016){: external}, [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-40217](https://nvd.nist.gov/vuln/detail/cve-2023-40217){: external}.
-- Updates the UBI to version `8.9-1029`.
-- Updates Go to version `1.21.4`.
-- s3fs fuse version updated to v1.93

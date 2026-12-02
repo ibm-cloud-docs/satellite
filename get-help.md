@@ -3,7 +3,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-02"
 
 keywords: satellite, hybrid, multicloud
 
@@ -24,7 +24,6 @@ Still having issues? Review different ways to get help and support for {{site.da
 {: #help-general}
 
 - Make sure that your command-line tools are up to date.
-    - In the terminal, you are notified when updates to the `ibmcloud` CLI and plug-ins are available. Be sure to keep your CLI up to date so that you can use all available commands and flags.
     - Make sure that your `kubectl` and `oc` CLI client matches the same Kubernetes version as your cluster server. [Kubernetes does not support](https://kubernetes.io/releases/version-skew-policy/){: external} `kubectl` client versions that are 2 or more versions apart from the server version (n +/- 2).
 - Keep the clusters and hosts in your {{site.data.keyword.satelliteshort}} location up to date.
 - Enable and review [logging](#review-logs) and [monitoring](/docs/satellite?topic=satellite-monitor) details to troubleshoot your {{site.data.keyword.satelliteshort}} components.
