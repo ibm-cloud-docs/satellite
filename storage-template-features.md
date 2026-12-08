@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-15"
+lastupdated: "2026-12-07"
 
 
 keywords: satellite storage, features, overview
@@ -26,8 +26,8 @@ subcollection: satellite
 | Azure Disk CSI Driver | 1.30.3 | Azure | True | True | False | Zonal | False |
 | Azure File CSI Driver | 1.31.2 | Azure | True | True | True | Regional | True |
 | GCP Compute Persistent Disk CSI Driver | 1.8.0 | Google | True | True | True | Zonal | False |
-| IBM Object Storage Plugin | 2.2 | IBM | 
-| [Beta] IBM VPC Block CSI driver | 5.1 | IBM | 
+| IBM Object Storage Plugin | 2.2 | IBM |
+| [Beta] IBM VPC Block CSI driver | 5.1 | IBM |
 | [Beta] Local Storage File and/or Block | 1.0.0 | AWS, IBM | False | False | False | Zonal | False |
 | NetApp Ontap-NAS Driver | 24.02 | AWS,Azure,IBM | True | True | True | Zonal | True |
 | NetApp Ontap-NAS Driver | 25.06 | AWS, Azure, IBM, GCP | True | True | True | Zonal | True |
