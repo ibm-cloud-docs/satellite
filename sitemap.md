@@ -3,7 +3,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-11"
 
 keywords: satellite, sitemap, IBM Cloud satellite, getting started, data, cloud
 subcollection: satellite
@@ -2359,8 +2359,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 * [Parameter reference](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#odf-local-parameter-reference)
 
-    * [4.16 parameter reference](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#odf-local-4.16-parameters)
-
     * [4.17 parameter reference](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#odf-local-4.17-parameters)
 
     * [4.18 parameter reference](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#odf-local-4.18-parameters)
@@ -2370,6 +2368,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [4.20 parameter reference](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#odf-local-4.20-parameters)
 
     * [4.21 parameter reference](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#odf-local-4.21-parameters)
+
+    * [4.22 parameter reference](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#odf-local-4.22-parameters)
 
 * [Storage class reference for ODF](/docs/satellite?topic=satellite-storage-odf-local&interface=cli#sat-storage-odf-local-sc-ref)
 
@@ -2413,8 +2413,6 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 * [Parameter reference](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#odf-remote-parameter-reference)
 
-    * [4.16 parameter reference](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#odf-remote-4.16-parameters)
-
     * [4.17 parameter reference](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#odf-remote-4.17-parameters)
 
     * [4.18 parameter reference](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#odf-remote-4.18-parameters)
@@ -2424,6 +2422,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [4.20 parameter reference](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#odf-remote-4.20-parameters)
 
     * [4.21 parameter reference](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#odf-remote-4.21-parameters)
+
+    * [4.22 parameter reference](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#odf-remote-4.22-parameters)
 
 * [Storage class reference for OpenShift Data Foundation for remote devices](/docs/satellite?topic=satellite-storage-odf-remote&interface=cli#sat-storage-odf-remote-sc-ref)
 
