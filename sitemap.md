@@ -3459,6 +3459,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 * [Version 2.2](/docs/satellite?topic=satellite-cl-storage-templates-ibm-object-storage-plugin#cl-storage-templates-ibm-object-storage-plugin-2.2)
 
+    * [10 December 2026, Version 2.2 - Revision 45](/docs/satellite?topic=satellite-cl-storage-templates-ibm-object-storage-plugin#cl-storage-templates-ibm-object-storage-plugin-2.2-45)
+
     * [08 September 2026, Version 2.2 - Revision 43](/docs/satellite?topic=satellite-cl-storage-templates-ibm-object-storage-plugin#cl-storage-templates-ibm-object-storage-plugin-2.2-43)
 
     * [20 August 2026, Version 2.2 - Revision 42](/docs/satellite?topic=satellite-cl-storage-templates-ibm-object-storage-plugin#cl-storage-templates-ibm-object-storage-plugin-2.2-42)
@@ -3573,6 +3575,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 * [Version 25.06](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-25.06)
 
+    * [10 December 2026, Version 25.06 - Revision 7](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-25.06-7)
+
     * [13 October 2026, Version 25.06 - Revision 5](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-25.06-5)
 
     * [08 September 2026, Version 25.06 - Revision 4](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-25.06-4)
@@ -3584,6 +3588,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [04 September 2025, Version 25.06 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-25.06-1)
 
 * [Version 24.02](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-24.02)
+
+    * [10 December 2026, Version 24.02 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-24.02-12)
 
     * [13 October 2026, Version 24.02 - Revision 10](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-nas#cl-storage-templates-netapp-ontap-nas-24.02-10)
 
@@ -3637,6 +3643,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 * [Version 25.06](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-25.06)
 
+    * [10 December 2026, Version 25.06 - Revision 6](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-25.06-6)
+
     * [13 October 2026, Version 25.06 - Revision 5](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-25.06-5)
 
     * [08 September 2026, Version 25.06 - Revision 4](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-25.06-4)
@@ -3648,6 +3656,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [04 September 2025, Version 25.06 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-25.06-1)
 
 * [Version 24.02](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-24.02)
+
+    * [10 December 2026, Version 24.02 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-24.02-12)
 
     * [13 October 2026, Version 24.02 - Revision 10](/docs/satellite?topic=satellite-cl-storage-templates-netapp-ontap-san#cl-storage-templates-netapp-ontap-san-24.02-10)
 
@@ -3729,7 +3739,13 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 [`odf-local` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local)
 
+* [Version 4.22](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.22)
+
+    * [10 December 2026, Version 4.22 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.22-1)
+
 * [Version 4.21](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.21)
+
+    * [10 December 2026, Version 4.21 - Revision 5](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.21-5)
 
     * [13 October 2026, Version 4.21 - Revision 3](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.21-3)
 
@@ -3738,6 +3754,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [20 August 2026, Version 4.21 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.21-1)
 
 * [Version 4.20](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.20)
+
+    * [10 December 2026, Version 4.20 - Revision 9](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.20-9)
 
     * [13 October 2026, Version 4.20 - Revision 7](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.20-7)
 
@@ -3754,6 +3772,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [03 March 2026, Version 4.20 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.20-1)
 
 * [Version 4.19](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.19)
+
+    * [10 December 2026, Version 4.19 - Revision 11](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.19-11)
 
     * [13 October 2026, Version 4.19 - Revision 9](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.19-9)
 
@@ -3774,6 +3794,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [21 October 2025, Version 4.19 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.19-1)
 
 * [Version 4.18](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.18)
+
+    * [10 December 2026, Version 4.18 - Revision 14](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.18-14)
 
     * [13 October 2026, Version 4.18 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.18-12)
 
@@ -3800,6 +3822,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [24 June 2025, Version 4.18 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.18-1)
 
 * [Version 4.17](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.17)
+
+    * [10 December 2026, Version 4.17 - Revision 18](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.17-18)
 
     * [13 October 2026, Version 4.17 - Revision 16](/docs/satellite?topic=satellite-cl-storage-templates-odf-local#cl-storage-templates-odf-local-4.17-16)
 
@@ -3969,7 +3993,13 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 [`odf-remote` storage template version change log](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote)
 
+* [Version 4.22](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.22)
+
+    * [10 December 2026, Version 4.22 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.22-1)
+
 * [Version 4.21](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.21)
+
+    * [10 December 2026, Version 4.21 - Revision 5](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.21-5)
 
     * [13 October 2026, Version 4.21 - Revision 3](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.21-3)
 
@@ -3978,6 +4008,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [20 August 2026, Version 4.21 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.21-1)
 
 * [Version 4.20](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.20)
+
+    * [10 December 2026, Version 4.20 - Revision 9](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.20-9)
 
     * [13 October 2026, Version 4.20 - Revision 7](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.20-7)
 
@@ -3994,6 +4026,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [03 March 2026, Version 4.20 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.20-1)
 
 * [Version 4.19](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.19)
+
+    * [10 December 2026, Version 4.19 - Revision 11](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.19-11)
 
     * [13 October 2026, Version 4.19 - Revision 9](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.19-9)
 
@@ -4014,6 +4048,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [21 October 2025, Version 4.19 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.19-1)
 
 * [Version 4.18](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.18)
+
+    * [10 December 2026, Version 4.18 - Revision 14](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.18-14)
 
     * [13 October 2026, Version 4.18 - Revision 12](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.18-12)
 
@@ -4040,6 +4076,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
     * [24 June 2025, Version 4.18 - Revision 1](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.18-1)
 
 * [Version 4.17](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.17)
+
+    * [10 December 2026, Version 4.17 - Revision 18](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.17-18)
 
     * [13 October 2026, Version 4.17 - Revision 16](/docs/satellite?topic=satellite-cl-storage-templates-odf-remote#cl-storage-templates-odf-remote-4.17-16)
 

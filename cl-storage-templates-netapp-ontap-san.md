@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-11"
 
 
 keywords: change log, version history, netapp-ontap-san
@@ -27,6 +27,14 @@ Review the version history for `netapp-ontap-san`.
 
 ## Version 25.06
 {: #cl-storage-templates-netapp-ontap-san-25.06}
+
+
+### 10 December 2026, Version 25.06 - Revision 6
+{: #cl-storage-templates-netapp-ontap-san-25.06-6}
+
+- Resolves the following CVEs: [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}.
+- Updates Go to version `1.26.11`.
+- Moved the tridentctl backend creation into the init container 
 
 
 ### 13 October 2026, Version 25.06 - Revision 5
@@ -67,6 +75,14 @@ Review the version history for `netapp-ontap-san`.
 
 ## Version 24.02
 {: #cl-storage-templates-netapp-ontap-san-24.02}
+
+
+### 10 December 2026, Version 24.02 - Revision 12
+{: #cl-storage-templates-netapp-ontap-san-24.02-12}
+
+- Resolves the following CVEs: [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}.
+- Updates Go to version `1.26.11`.
+- Moved the tridentctl backend creation into the init container 
 
 
 ### 13 October 2026, Version 24.02 - Revision 10
