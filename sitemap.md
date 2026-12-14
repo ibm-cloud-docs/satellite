@@ -3,7 +3,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-14"
 
 keywords: satellite, sitemap, IBM Cloud satellite, getting started, data, cloud
 subcollection: satellite
@@ -2743,6 +2743,10 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 * [`subscription` commands](/docs/satellite?topic=satellite-icsat_map#icks_map_subscription)
 
 [CLI reference for {{site.data.keyword.satelliteshort}} commands](/docs/satellite?topic=satellite-satellite-cli-reference#satellite-cli-reference)
+
+* [Global options](/docs/satellite?topic=satellite-satellite-cli-reference#sat-cli-global-options)
+
+* [`ibmcloud sat help`](/docs/satellite?topic=satellite-satellite-cli-reference#help-cli)
 
 * [Acl commands](/docs/satellite?topic=satellite-satellite-cli-reference#acl-cli)
 
