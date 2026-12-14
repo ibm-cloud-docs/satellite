@@ -3,7 +3,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-14"
 
 keywords: satellite cli reference, satellite commands, satellite cli, satellite reference
 
@@ -37,8 +37,41 @@ To install the CLI, see [Installing the the CLI](/docs/satellite?topic=satellite
     ```
     {: pre}
 
+## Global options
+{: #sat-cli-global-options}
+
+The following options are available for all `ibmcloud sat` commands that run an action. They are not available for the `help` commands. The commands are formatted similar to the following example.
+
+```sh
+ibmcloud sat COMMAND --FLAG
+```
+{: codeblock}
+
+`-h, --help`
+:   Display help information for a command.
+
+`-q`
+:   Do not show the message of the day or update reminders.
 
 
+
+
+
+
+
+## `ibmcloud sat help`
+{: #help-cli}
+
+
+
+Display the list of commands for the `sat` CLI plug-in, or display help information for a specific command.
+
+```sh
+ibmcloud sat help [COMMAND]
+```
+
+`COMMAND`
+:    The name of the command to display help for. If not specified, the list of all `ibmcloud sat` commands is displayed.
 
 
 
@@ -60,6 +93,7 @@ Create an ACL.
 ibmcloud sat acl create --name NAME (--subnet SUBNET ...) [--endpoint ENDPOINT ...] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-create-options}
 
@@ -75,9 +109,6 @@ ibmcloud sat acl create --name NAME (--subnet SUBNET ...) [--endpoint ENDPOINT .
 
 `--name`
 :    The name for the ACL.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet`
 :    An IP or CIDR block allowed by this ACL. Value must be fully contained in the following CIDRs: 10.0.0.0/8, 161.26.0.0/16, 166.8.0.0/14, 172.16.0.0/12.
@@ -105,6 +136,7 @@ Add one or more enabled endpoints to an ACL.
 ibmcloud sat acl endpoint add --acl-id ID (--endpoint ENDPOINT ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-endpoint-add-options}
 
@@ -120,9 +152,6 @@ ibmcloud sat acl endpoint add --acl-id ID (--endpoint ENDPOINT ...) [-q] (--conn
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -148,6 +177,7 @@ ibmcloud sat acl endpoint help
 ```
 
 
+
 #### Examples
 {: #acl-endpoint-help-examples}
 
@@ -170,6 +200,7 @@ List all enabled endpoints for an ACL.
 ibmcloud sat acl endpoint ls --acl-id ID [--output OUTPUT] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-endpoint-ls-options}
 
@@ -185,9 +216,6 @@ ibmcloud sat acl endpoint ls --acl-id ID [--output OUTPUT] [-q] (--connector-id 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -212,6 +240,7 @@ Remove one or more enabled endpoints from an ACL.
 ibmcloud sat acl endpoint rm --acl-id ID (--endpoint ENDPOINT ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-endpoint-rm-options}
 
@@ -227,9 +256,6 @@ ibmcloud sat acl endpoint rm --acl-id ID (--endpoint ENDPOINT ...) [-q] (--conne
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -254,6 +280,7 @@ View the details of an ACL.
 ibmcloud sat acl get --acl-id ID [--output OUTPUT] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-get-options}
 
@@ -269,9 +296,6 @@ ibmcloud sat acl get --acl-id ID [--output OUTPUT] [-q] (--connector-id ID | --l
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -297,6 +321,7 @@ ibmcloud sat acl help
 ```
 
 
+
 #### Examples
 {: #acl-help-examples}
 
@@ -319,6 +344,7 @@ List all ACLs for a Satellite connector or location.
 ibmcloud sat acl ls [--output OUTPUT] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-ls-options}
 
@@ -331,9 +357,6 @@ ibmcloud sat acl ls [--output OUTPUT] [-q] (--connector-id ID | --location LOCAT
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -358,6 +381,7 @@ Delete an ACL.
 ibmcloud sat acl rm --acl-id ID [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-rm-options}
 
@@ -370,9 +394,6 @@ ibmcloud sat acl rm --acl-id ID [-q] (--connector-id ID | --location LOCATION)
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -397,6 +418,7 @@ Add one or more subnets to an ACL.
 ibmcloud sat acl subnet add --acl-id ID (--subnet SUBNET ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-subnet-add-options}
 
@@ -409,9 +431,6 @@ ibmcloud sat acl subnet add --acl-id ID (--subnet SUBNET ...) [-q] (--connector-
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet`
 :    An IP or CIDR block allowed by this ACL. Value must be fully contained in the following CIDRs: 10.0.0.0/8, 161.26.0.0/16, 166.8.0.0/14, 172.16.0.0/12.
@@ -440,6 +459,7 @@ ibmcloud sat acl subnet help
 ```
 
 
+
 #### Examples
 {: #acl-subnet-help-examples}
 
@@ -462,6 +482,7 @@ Remove one or more subnets from an ACL.
 ibmcloud sat acl subnet rm --acl-id ID (--subnet SUBNET ...) [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-subnet-rm-options}
 
@@ -474,9 +495,6 @@ ibmcloud sat acl subnet rm --acl-id ID (--subnet SUBNET ...) [-q] (--connector-i
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet`
 :    An IP or CIDR block allowed by this ACL. Value must be fully contained in the following CIDRs: 10.0.0.0/8, 161.26.0.0/16, 166.8.0.0/14, 172.16.0.0/12.
@@ -504,6 +522,7 @@ Update the name of an ACL.
 ibmcloud sat acl update --acl-id ID --name NAME [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #acl-update-options}
 
@@ -519,9 +538,6 @@ ibmcloud sat acl update --acl-id ID --name NAME [-q] (--connector-id ID | --loca
 
 `--name`
 :    The new name for the ACL.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -552,15 +568,13 @@ Get a Satellite Connector Agent for a specific platform. Download the Agent `.zi
 ibmcloud sat agent attach --platform PLATFORM [-q]
 ```
 
+
 #### Command options
 {: #agent-attach-options}
 
 
 `--platform`
 :    The platform for the Satellite Connector Agent. For more information about Docker, see the documentation at https://ibm.biz/satconagent Available options: windows, docker
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -586,6 +600,7 @@ ibmcloud sat agent help
 ```
 
 
+
 #### Examples
 {: #agent-help-examples}
 
@@ -608,6 +623,7 @@ List all Agents for a Satellite Connector.
 ibmcloud sat agent ls --connector-id ID [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #agent-ls-options}
 
@@ -617,9 +633,6 @@ ibmcloud sat agent ls --connector-id ID [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -650,6 +663,7 @@ Get the details of a registered cluster.
 ibmcloud sat cluster get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-get-options}
 
@@ -659,9 +673,6 @@ ibmcloud sat cluster get --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -687,6 +698,7 @@ ibmcloud sat cluster help
 ```
 
 
+
 #### Examples
 {: #cluster-help-examples}
 
@@ -709,6 +721,7 @@ List all registered clusters in your IBM Cloud account.
 ibmcloud sat cluster ls [--filter FILTER] [--limit LIMIT] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-ls-options}
 
@@ -721,9 +734,6 @@ ibmcloud sat cluster ls [--filter FILTER] [--limit LIMIT] [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -748,15 +758,13 @@ Get a `kubectl` command to register your cluster in a Satellite configuration. L
 ibmcloud sat cluster register --name NAME [-q] [--silent]
 ```
 
+
 #### Command options
 {: #cluster-register-options}
 
 
 `--name`
 :    Specify the name of the cluster that you want to register
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--silent`
 :    Silent. Return only the registration command in the output.
@@ -784,6 +792,7 @@ Remove a cluster registration. The cluster is no longer subscribed to a Satellit
 ibmcloud sat cluster unregister --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-unregister-options}
 
@@ -793,9 +802,6 @@ ibmcloud sat cluster unregister --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -826,6 +832,7 @@ Create a configuration to specify what Kubernetes resources you want to deploy t
 ibmcloud sat config create --name NAME [-q] (--data-location LOCATION | --provider PROVIDER)
 ```
 
+
 #### Command options
 {: #config-create-options}
 
@@ -838,9 +845,6 @@ ibmcloud sat config create --name NAME [-q] (--data-location LOCATION | --provid
 
 `--provider`
 :    Indicate the remote GitOps provider for the Satellite configuration. This provider stores the Kubernetes resource definitions. Strategy: GitOps. Allowed values: github, gitlab
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -865,6 +869,7 @@ Get details of a Satellite configuration, such as the versions or subscriptions 
 ibmcloud sat config get --config CONFIG [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #config-get-options}
 
@@ -874,9 +879,6 @@ ibmcloud sat config get --config CONFIG [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -902,6 +904,7 @@ ibmcloud sat config help
 ```
 
 
+
 #### Examples
 {: #config-help-examples}
 
@@ -924,15 +927,13 @@ List all Satellite configurations in your IBM Cloud account.
 ibmcloud sat config ls [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #config-ls-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -957,6 +958,7 @@ Rename a Satellite configuration.
 ibmcloud sat config rename --config CONFIG --name NAME [-q]
 ```
 
+
 #### Command options
 {: #config-rename-options}
 
@@ -966,9 +968,6 @@ ibmcloud sat config rename --config CONFIG --name NAME [-q]
 
 `--name`
 :    Provide a new name for the Satellite configuration.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -993,6 +992,7 @@ Remove a Satellite configuration. All associated subscriptions must be removed f
 ibmcloud sat config rm --config CONFIG [-f] [-q]
 ```
 
+
 #### Command options
 {: #config-rm-options}
 
@@ -1002,9 +1002,6 @@ ibmcloud sat config rm --config CONFIG [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1029,6 +1026,7 @@ Create a configuration version to update existing Kubernetes resources for your 
 ibmcloud sat config version create --config CONFIG --file-format FORMAT --name NAME --read-config CONFIG [--description DESCRIPTION] [-q]
 ```
 
+
 #### Command options
 {: #config-version-create-options}
 
@@ -1044,9 +1042,6 @@ ibmcloud sat config version create --config CONFIG --file-format FORMAT --name N
 
 `--name`
 :    Provide a name for the Satellite configuration version.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--read-config`
 :    Specify the file path for the configuration version file.
@@ -1078,6 +1073,7 @@ Get details for a Satellite configuration version.
 ibmcloud sat config version get --config CONFIG --version VERSION [--output OUTPUT] [-q] [--save-config]
 ```
 
+
 #### Command options
 {: #config-version-get-options}
 
@@ -1087,9 +1083,6 @@ ibmcloud sat config version get --config CONFIG --version VERSION [--output OUTP
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--save-config`
 :    Download and save the configuration version to a temporary file.
@@ -1121,6 +1114,7 @@ ibmcloud sat config version help
 ```
 
 
+
 #### Examples
 {: #config-version-help-examples}
 
@@ -1143,6 +1137,7 @@ Remove a Satellite configuration version.
 ibmcloud sat config version rm --config CONFIG --version VERSION [-f] [-q]
 ```
 
+
 #### Command options
 {: #config-version-rm-options}
 
@@ -1152,9 +1147,6 @@ ibmcloud sat config version rm --config CONFIG --version VERSION [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Indicate the name or ID of the Satellite configuration version. To list versions, run `ibmcloud sat config get --config <configuration_name_or_ID>`.
@@ -1188,15 +1180,13 @@ Create a Satellite connector.
 ibmcloud sat connector create --name NAME --region REGION [-q]
 ```
 
+
 #### Command options
 {: #connector-create-options}
 
 
 `--name`
 :    The name for the Satellite connector.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    The IBM Cloud region to manage your Satellite connector.
@@ -1224,6 +1214,7 @@ View the details of a Satellite Connector.
 ibmcloud sat connector get --connector-id ID [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #connector-get-options}
 
@@ -1233,9 +1224,6 @@ ibmcloud sat connector get --connector-id ID [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1261,6 +1249,7 @@ ibmcloud sat connector help
 ```
 
 
+
 #### Examples
 {: #connector-help-examples}
 
@@ -1283,6 +1272,7 @@ View the Satellite Connectors in your IBM Cloud account.
 ibmcloud sat connector ls [--after AFTER] [--first FIRST] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #connector-ls-options}
 
@@ -1295,9 +1285,6 @@ ibmcloud sat connector ls [--after AFTER] [--first FIRST] [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1322,6 +1309,7 @@ Delete a Satellite connector.
 ibmcloud sat connector rm --connector-id ID [-f] [-q]
 ```
 
+
 #### Command options
 {: #connector-rm-options}
 
@@ -1331,9 +1319,6 @@ ibmcloud sat connector rm --connector-id ID [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1364,6 +1349,7 @@ Get the authentication settings for an endpoint.
 ibmcloud sat endpoint authn get --endpoint ENDPOINT [--output OUTPUT] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-authn-get-options}
 
@@ -1379,9 +1365,6 @@ ibmcloud sat endpoint authn get --endpoint ENDPOINT [--output OUTPUT] [-q] (--co
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1407,6 +1390,7 @@ ibmcloud sat endpoint authn help
 ```
 
 
+
 #### Examples
 {: #endpoint-authn-help-examples}
 
@@ -1429,6 +1413,7 @@ Replace existing authentication certificates with new ones. There are two TLS co
 ibmcloud sat endpoint authn rotate --endpoint ENDPOINT [--dest-ca-cert-file FILE] [--dest-cert-file FILE] [--dest-key-file FILE] [-q] [--source-ca-cert-file FILE] [--source-cert-file FILE] [--source-key-file FILE] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-authn-rotate-options}
 
@@ -1450,9 +1435,6 @@ ibmcloud sat endpoint authn rotate --endpoint ENDPOINT [--dest-ca-cert-file FILE
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--source-ca-cert-file`
 :    Trusted CA certificate or chain used to validate the source client's certificate when source-tls-mode is mutual. For example `myCA.pem`.
@@ -1486,6 +1468,7 @@ Set authentication settings for an endpoint. There are two TLS connections in th
 ibmcloud sat endpoint authn set --endpoint ENDPOINT [--dest-ca-cert-file FILE] [--dest-cert-file FILE] [--dest-key-file FILE] [--dest-tls-mode MODE] [-q] [--source-ca-cert-file FILE] [--source-cert-file FILE] [--source-key-file FILE] [--source-tls-mode MODE] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-authn-set-options}
 
@@ -1510,9 +1493,6 @@ ibmcloud sat endpoint authn set --endpoint ENDPOINT [--dest-ca-cert-file FILE] [
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--source-ca-cert-file`
 :    Trusted CA certificate or chain used to validate the source client's certificate when source-tls-mode is mutual. For example `myCA.pem`.
@@ -1549,6 +1529,7 @@ Create an endpoint.
 ibmcloud sat endpoint create --dest-hostname HOSTNAME --dest-port PORT --dest-type TYPE --name NAME --source-protocol PROTOCOL [--dest-protocol PROTOCOL] [--idle-timeout-seconds SECONDS] [--output OUTPUT] [-q] [--sni SNI] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-create-options}
 
@@ -1579,9 +1560,6 @@ ibmcloud sat endpoint create --dest-hostname HOSTNAME --dest-port PORT --dest-ty
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--sni`
 :    Specify the server name indicator, if you specify a `tls` or `https` source protocol and want a separate hostname to be added to the TLS handshake.
@@ -1618,6 +1596,7 @@ Disable an endpoint.
 ibmcloud sat endpoint disable --endpoint ENDPOINT [-f] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-disable-options}
 
@@ -1633,9 +1612,6 @@ ibmcloud sat endpoint disable --endpoint ENDPOINT [-f] [-q] (--connector-id ID |
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1660,6 +1636,7 @@ Enable an endpoint.
 ibmcloud sat endpoint enable --endpoint ENDPOINT [-f] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-enable-options}
 
@@ -1675,9 +1652,6 @@ ibmcloud sat endpoint enable --endpoint ENDPOINT [-f] [-q] (--connector-id ID | 
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1702,6 +1676,7 @@ View the details of an endpoint.
 ibmcloud sat endpoint get --endpoint ENDPOINT [--output OUTPUT] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-get-options}
 
@@ -1717,9 +1692,6 @@ ibmcloud sat endpoint get --endpoint ENDPOINT [--output OUTPUT] [-q] (--connecto
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1745,6 +1717,7 @@ ibmcloud sat endpoint help
 ```
 
 
+
 #### Examples
 {: #endpoint-help-examples}
 
@@ -1767,6 +1740,7 @@ List all endpoints in a Satellite location.
 ibmcloud sat endpoint ls [--output OUTPUT] [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-ls-options}
 
@@ -1779,9 +1753,6 @@ ibmcloud sat endpoint ls [--output OUTPUT] [-q] (--connector-id ID | --location 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1806,6 +1777,7 @@ Delete an endpoint.
 ibmcloud sat endpoint rm --endpoint ENDPOINT [-q] (--connector-id ID | --location LOCATION)
 ```
 
+
 #### Command options
 {: #endpoint-rm-options}
 
@@ -1818,9 +1790,6 @@ ibmcloud sat endpoint rm --endpoint ENDPOINT [-q] (--connector-id ID | --locatio
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1844,6 +1813,7 @@ Update an endpoint. Only the options that you specify are updated.
 ```sh
 ibmcloud sat endpoint update --endpoint ENDPOINT [--dest-hostname HOSTNAME] [--dest-port PORT] [--dest-protocol PROTOCOL] [--idle-timeout-seconds SECONDS] [--name NAME] [-q] [--sni SNI] [--source-protocol PROTOCOL] (--connector-id ID | --location LOCATION)
 ```
+
 
 #### Command options
 {: #endpoint-update-options}
@@ -1872,9 +1842,6 @@ ibmcloud sat endpoint update --endpoint ENDPOINT [--dest-hostname HOSTNAME] [--d
 
 `--name`
 :    Provide a new name for the endpoint.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--sni`
 :    Specify the server name indicator, if you specify a `tls` or `https` source protocol and want a separate hostname to be added to the TLS handshake.
@@ -1912,6 +1879,7 @@ ibmcloud sat experimental endpoint help
 ```
 
 
+
 #### Examples
 {: #experimental-endpoint-help-examples}
 
@@ -1933,6 +1901,7 @@ Show help
 ```sh
 ibmcloud sat experimental help
 ```
+
 
 
 #### Examples
@@ -1963,6 +1932,7 @@ Add a cluster to your cluster group. The cluster can run in your Satellite locat
 ibmcloud sat group attach (--cluster CLUSTER ...) --group GROUP [-q]
 ```
 
+
 #### Command options
 {: #group-attach-options}
 
@@ -1972,9 +1942,6 @@ ibmcloud sat group attach (--cluster CLUSTER ...) --group GROUP [-q]
 
 `-g`, `--group`
 :    Specify the name or ID of a Satellite cluster group. To list available cluster groups, run `ibmcloud sat group ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1999,6 +1966,7 @@ Create a cluster group. Then, you can subscribe the cluster group to a Satellite
 ibmcloud sat group create --name NAME [--cluster CLUSTER ...] [-q]
 ```
 
+
 #### Command options
 {: #group-create-options}
 
@@ -2008,9 +1976,6 @@ ibmcloud sat group create --name NAME [--cluster CLUSTER ...] [-q]
 
 `--name`
 :    Provide a name of the Satellite cluster group.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2035,6 +2000,7 @@ Removes one or more clusters from your Satellite cluster group and deletes the K
 ibmcloud sat group detach (--cluster CLUSTER ...) --group GROUP [-f] [-q]
 ```
 
+
 #### Command options
 {: #group-detach-options}
 
@@ -2047,9 +2013,6 @@ ibmcloud sat group detach (--cluster CLUSTER ...) --group GROUP [-f] [-q]
 
 `-g`, `--group`
 :    Specify the name or ID of a Satellite cluster group. To list available cluster groups, run `ibmcloud sat group ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2074,6 +2037,7 @@ Get detailed information for a Satellite cluster group.
 ibmcloud sat group get --group GROUP [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #group-get-options}
 
@@ -2083,9 +2047,6 @@ ibmcloud sat group get --group GROUP [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2111,6 +2072,7 @@ ibmcloud sat group help
 ```
 
 
+
 #### Examples
 {: #group-help-examples}
 
@@ -2133,15 +2095,13 @@ List all Satellite cluster groups in your IBM Cloud account.
 ibmcloud sat group ls [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #group-ls-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2166,6 +2126,7 @@ Remove a Satellite cluster group, which unsubscribes clusters and deletes the Ku
 ibmcloud sat group rm --group GROUP [-f] [-q]
 ```
 
+
 #### Command options
 {: #group-rm-options}
 
@@ -2175,9 +2136,6 @@ ibmcloud sat group rm --group GROUP [-f] [-q]
 
 `-g`, `--group`
 :    Specify the name or ID of a Satellite cluster group. To list available cluster groups, run `ibmcloud sat group ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2208,6 +2166,7 @@ Assign a host to a Satellite location control plane or cluster.
 ibmcloud sat host assign --location LOCATION [--cluster CLUSTER] [--host HOST] [--host-label LABEL ...] [-q] [--worker-pool POOL] [--zone ZONE]
 ```
 
+
 #### Command options
 {: #host-assign-options}
 
@@ -2226,9 +2185,6 @@ ibmcloud sat host assign --location LOCATION [--cluster CLUSTER] [--host HOST] [
 
 `-p`, `--worker-pool`
 :    The name or ID of the worker pool within the cluster to assign the host. If no worker pool is specified, the host is assigned to the default worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    The name or ID of the zone to assign the host. To find available zones, run `ibmcloud sat location get --location <location_name_or_ID>` and look for the `Host Zones` field.
@@ -2256,6 +2212,7 @@ Create and download a script that you can run on your hosts to attach them to yo
 ibmcloud sat host attach --location LOCATION [--host-label LABEL ...] [--host-link-agent-endpoint ENDPOINT] [--operating-system SYSTEM] [-q] [--reset-key]
 ```
 
+
 #### Command options
 {: #host-attach-options}
 
@@ -2271,9 +2228,6 @@ ibmcloud sat host attach --location LOCATION [--host-label LABEL ...] [--host-li
 
 `--operating-system`
 :    The operating system of the hosts you want to attach to your location. To attach RHCOS hosts, your location must be RHCOS enabled. Accepted values: `RHEL`, `RHCOS`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--reset-key`
 :    Reset the key that the control plane uses to attach and assign hosts in the location. See https://ibm.biz/reset-key.
@@ -2301,6 +2255,7 @@ View the details of a Satellite host.
 ibmcloud sat host get --host HOST --location LOCATION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #host-get-options}
 
@@ -2313,9 +2268,6 @@ ibmcloud sat host get --host HOST --location LOCATION [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2341,6 +2293,7 @@ ibmcloud sat host help
 ```
 
 
+
 #### Examples
 {: #host-help-examples}
 
@@ -2363,6 +2316,7 @@ List all hosts that are attached to a Satellite location, including hosts that a
 ibmcloud sat host ls --location LOCATION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #host-ls-options}
 
@@ -2372,9 +2326,6 @@ ibmcloud sat host ls --location LOCATION [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2399,6 +2350,7 @@ Remove a host from a Satellite location.
 ibmcloud sat host rm --host HOST --location LOCATION [-f] [-q]
 ```
 
+
 #### Command options
 {: #host-rm-options}
 
@@ -2411,9 +2363,6 @@ ibmcloud sat host rm --host HOST --location LOCATION [-f] [-q]
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2438,6 +2387,7 @@ Update host information, such as zones and labels.
 ibmcloud sat host update --host HOST --location LOCATION [--host-label LABEL ...] [-q] [--zone ZONE]
 ```
 
+
 #### Command options
 {: #host-update-options}
 
@@ -2450,9 +2400,6 @@ ibmcloud sat host update --host HOST --location LOCATION [--host-label LABEL ...
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    The name or ID of the zone to associate the host. You cannot change the zone of hosts that are assigned to a resource, such as a cluster. You must unassign them first. To list available zones, run `ibmcloud sat location get --location <ID>`.
@@ -2487,6 +2434,7 @@ ibmcloud sat key help
 ```
 
 
+
 #### Examples
 {: #key-help-examples}
 
@@ -2509,15 +2457,13 @@ List all Satellite Config keys in your IBM Cloud account.
 ibmcloud sat key ls [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #key-ls-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2542,6 +2488,7 @@ Remove a Satellite Config key. Any cluster that still uses this key cannot conne
 ibmcloud sat key rm --key KEY [-f] [-q]
 ```
 
+
 #### Command options
 {: #key-rm-options}
 
@@ -2551,9 +2498,6 @@ ibmcloud sat key rm --key KEY [-f] [-q]
 
 `--key`
 :    The name or ID of a Satellite Config key.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2578,6 +2522,7 @@ Generate a new key for use by managed clusters to connect to Satellite Config.
 ibmcloud sat key rotate --name NAME [-f] [-q]
 ```
 
+
 #### Command options
 {: #key-rotate-options}
 
@@ -2587,9 +2532,6 @@ ibmcloud sat key rotate --name NAME [-f] [-q]
 
 `--name`
 :    The name of the new Satellite Config key.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2619,6 +2561,7 @@ Create a Satellite location. A Satellite location is a representation of an envi
 ```sh
 ibmcloud sat location create --managed-from REGION --name NAME [--capability CAPABILITY ...] [--cos-bucket BUCKET] [--description DESCRIPTION] [--ha-zone ZONE ...] [--physical-address ADDRESS] [--pod-network-interface-selection SELECTION] [--pod-subnet SUBNET] [--provider PROVIDER] [--provider-credential CREDENTIAL] [--provider-region REGION] [-q] [--service-subnet SUBNET]
 ```
+
 
 #### Command options
 {: #location-create-options}
@@ -2660,9 +2603,6 @@ ibmcloud sat location create --managed-from REGION --name NAME [--capability CAP
 `--provider-region`
 :    Specify the region in the infrastructure provider where you plan to create the hosts for the Satellite location. If you include this option, you must also include the `--provider` option.
 
-`-q`
-:    Do not show the message of the day or update reminders.
-
 `--service-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for services. The subnet must be `/24` or larger. See [https://ibm.biz/sat-location-create](https://ibm.biz/sat-location-create). Default value: `172.20.0.0/16`
 
@@ -2689,6 +2629,7 @@ View the details of a registered subdomain in a Satellite location.
 ibmcloud sat location dns get --location LOCATION --subdomain SUBDOMAIN [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #location-dns-get-options}
 
@@ -2698,9 +2639,6 @@ ibmcloud sat location dns get --location LOCATION --subdomain SUBDOMAIN [--outpu
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subdomain`
 :    Specify the subdomain name. To list existing subdomains, run `ibmcloud sat location dns ls --location <ID>`.
@@ -2729,6 +2667,7 @@ ibmcloud sat location dns help
 ```
 
 
+
 #### Examples
 {: #location-dns-help-examples}
 
@@ -2751,6 +2690,7 @@ List the registered subdomains in a Satellite location.
 ibmcloud sat location dns ls --location LOCATION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #location-dns-ls-options}
 
@@ -2760,9 +2700,6 @@ ibmcloud sat location dns ls --location LOCATION [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2787,6 +2724,7 @@ Set a subdomain for the hosts assigned to the control plane in a Satellite locat
 ibmcloud sat location dns register (--ip IP ...) --location LOCATION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #location-dns-register-options}
 
@@ -2799,9 +2737,6 @@ ibmcloud sat location dns register (--ip IP ...) --location LOCATION [--output O
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2826,6 +2761,7 @@ View the details of a Satellite location.
 ibmcloud sat location get --location LOCATION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #location-get-options}
 
@@ -2835,9 +2771,6 @@ ibmcloud sat location get --location LOCATION [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2863,6 +2796,7 @@ ibmcloud sat location help
 ```
 
 
+
 #### Examples
 {: #location-help-examples}
 
@@ -2885,15 +2819,13 @@ List all Satellite locations in your IBM Cloud account.
 ibmcloud sat location ls [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #location-ls-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2918,6 +2850,7 @@ Delete a location. Before you run this command, back up your configurations and 
 ibmcloud sat location rm --location LOCATION [-f] [-q]
 ```
 
+
 #### Command options
 {: #location-rm-options}
 
@@ -2927,9 +2860,6 @@ ibmcloud sat location rm --location LOCATION [-f] [-q]
 
 `--location`
 :    The name or ID of the Satellite location. To find the location ID or name, run `ibmcloud sat location ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2954,6 +2884,7 @@ Update the name or description of a Satellite location.
 ibmcloud sat location update --location-id ID [--description DESCRIPTION] [--name NAME] [-q]
 ```
 
+
 #### Command options
 {: #location-update-options}
 
@@ -2966,9 +2897,6 @@ ibmcloud sat location update --location-id ID [--description DESCRIPTION] [--nam
 
 `--name`
 :    Specify a new name for the Satellite location. Location names must start with a letter, can contain letters, numbers, periods (.), and hyphen (-), and must be fewer than 36 characters. Do not reuse names, including names of deleted locations.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2999,12 +2927,6 @@ View the current user messages.
 ibmcloud sat messages [-q]
 ```
 
-#### Command options
-{: #messages-options}
-
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3035,6 +2957,7 @@ View the details of a Kubernetes resource that is managed by a Satellite configu
 ibmcloud sat resource get --resource RESOURCE [--history HISTORY] [--output OUTPUT] [-q] [--save-data]
 ```
 
+
 #### Command options
 {: #resource-get-options}
 
@@ -3044,9 +2967,6 @@ ibmcloud sat resource get --resource RESOURCE [--history HISTORY] [--output OUTP
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--resource`
 :    Specify the Kubernetes resource ID. To find Kubernetes resources, run `ibmcloud sat resource ls`.
@@ -3078,6 +2998,7 @@ ibmcloud sat resource help
 ```
 
 
+
 #### Examples
 {: #resource-help-examples}
 
@@ -3100,6 +3021,7 @@ Get history for a Kubernetes resource.
 ibmcloud sat resource history get --resource RESOURCE [--limit LIMIT] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #resource-history-get-options}
 
@@ -3109,9 +3031,6 @@ ibmcloud sat resource history get --resource RESOURCE [--limit LIMIT] [--output 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--resource`
 :    The Kubernetes resource ID.
@@ -3140,6 +3059,7 @@ ibmcloud sat resource history help
 ```
 
 
+
 #### Examples
 {: #resource-history-help-examples}
 
@@ -3162,6 +3082,7 @@ Search Kubernetes resources that are managed by Satellite.
 ibmcloud sat resource ls [--limit LIMIT] [--output OUTPUT] [-q] [--search SEARCH] (--cluster CLUSTER | --subscription SUBSCRIPTION)
 ```
 
+
 #### Command options
 {: #resource-ls-options}
 
@@ -3174,9 +3095,6 @@ ibmcloud sat resource ls [--limit LIMIT] [--output OUTPUT] [-q] [--search SEARCH
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--search`
 :    Indicate the string to filter search results of Kubernetes resources, such as a pod or namespace name.
@@ -3214,6 +3132,7 @@ ibmcloud sat service help
 ```
 
 
+
 #### Examples
 {: #service-help-examples}
 
@@ -3236,6 +3155,7 @@ List all Satellite service clusters in your location to review details, such as 
 ibmcloud sat service ls --location LOCATION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #service-ls-options}
 
@@ -3245,9 +3165,6 @@ ibmcloud sat service ls --location LOCATION [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3281,6 +3198,7 @@ Disable automatic patches for a Satellite storage assignment.
 ibmcloud sat storage assignment autopatch disable --config CONFIG [-q] (--all | --assignment ASSIGNMENT)
 ```
 
+
 #### Command options
 {: #storage-assignment-autopatch-disable-options}
 
@@ -3293,9 +3211,6 @@ ibmcloud sat storage assignment autopatch disable --config CONFIG [-q] (--all | 
 
 `--config`
 :    The name or ID of a Satellite storage configuration. To list available storage configurations, run `ibmcloud sat storage config ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3323,6 +3238,7 @@ Enable automatic patches for a Satellite storage assignment.
 ibmcloud sat storage assignment autopatch enable --config CONFIG [-q] (--all | --assignment ASSIGNMENT)
 ```
 
+
 #### Command options
 {: #storage-assignment-autopatch-enable-options}
 
@@ -3335,9 +3251,6 @@ ibmcloud sat storage assignment autopatch enable --config CONFIG [-q] (--all | -
 
 `--config`
 :    The name or ID of a Satellite storage configuration. To list available storage configurations, run `ibmcloud sat storage config ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3363,6 +3276,7 @@ ibmcloud sat storage assignment autopatch help
 ```
 
 
+
 #### Examples
 {: #storage-assignment-autopatch-help-examples}
 
@@ -3385,6 +3299,7 @@ Create an assignment to deploy your storage configurations to clusters in your S
 ibmcloud sat storage assignment create --config CONFIG [--name NAME] [-q] (--cluster CLUSTER | --group GROUP | --service-cluster-id CLUSTER)
 ```
 
+
 #### Command options
 {: #storage-assignment-create-options}
 
@@ -3400,9 +3315,6 @@ ibmcloud sat storage assignment create --config CONFIG [--name NAME] [-q] (--clu
 
 `--name`
 :    Provide a name for Satellite storage assignment.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--service-cluster-id`
 :    Specify the ID of the service cluster for the assignment. To find the service cluster ID, run `ibmcloud sat service ls --location <location>`.
@@ -3430,6 +3342,7 @@ Get the details of a Satellite storage assignment.
 ibmcloud sat storage assignment get --assignment ASSIGNMENT [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-assignment-get-options}
 
@@ -3439,9 +3352,6 @@ ibmcloud sat storage assignment get --assignment ASSIGNMENT [--output OUTPUT] [-
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3465,6 +3375,7 @@ Show help
 ```sh
 ibmcloud sat storage assignment help
 ```
+
 
 
 #### Examples
@@ -3495,6 +3406,7 @@ To list all assignments for a configuration: ibmcloud sat storage assignment ls 
 ibmcloud sat storage assignment ls [--output OUTPUT] [-q] (--cluster CLUSTER | --config CONFIG | --location LOCATION | --service-cluster-id CLUSTER)
 ```
 
+
 #### Command options
 {: #storage-assignment-ls-options}
 
@@ -3510,9 +3422,6 @@ ibmcloud sat storage assignment ls [--output OUTPUT] [-q] (--cluster CLUSTER | -
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--service-cluster-id`
 :    Specify the ID of the service cluster for the assignments. To find the service cluster ID, run `ibmcloud sat service ls --location <location>`.
@@ -3540,6 +3449,7 @@ Apply storage configuration changes to the associated assignments.
 ibmcloud sat storage assignment patch --assignment ASSIGNMENT [-f] [-q]
 ```
 
+
 Aliases: `ibmcloud sat upgrade`
 
 #### Command options
@@ -3551,9 +3461,6 @@ Aliases: `ibmcloud sat upgrade`
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3578,6 +3485,7 @@ Remove a Satellite storage assignment. The Kubernetes resources are deleted from
 ibmcloud sat storage assignment rm --assignment ASSIGNMENT [-f] [-q]
 ```
 
+
 #### Command options
 {: #storage-assignment-rm-options}
 
@@ -3587,9 +3495,6 @@ ibmcloud sat storage assignment rm --assignment ASSIGNMENT [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3614,6 +3519,7 @@ Update a Satellite storage assignment.
 ibmcloud sat storage assignment update --assignment ASSIGNMENT [-f] [--group GROUP ...] [--name NAME] [-q]
 ```
 
+
 #### Command options
 {: #storage-assignment-update-options}
 
@@ -3629,9 +3535,6 @@ ibmcloud sat storage assignment update --assignment ASSIGNMENT [-f] [--group GRO
 
 `--name`
 :    Provide a new name for the Satellite storage assignment.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3656,6 +3559,7 @@ Create a custom Satellite storage class.
 ibmcloud sat storage config class add --config-name NAME --name NAME (--param PARAM ...) [-q]
 ```
 
+
 #### Command options
 {: #storage-config-class-add-options}
 
@@ -3668,9 +3572,6 @@ ibmcloud sat storage config class add --config-name NAME --name NAME (--param PA
 
 `-p`, `--param`
 :    Specify a `key=value` pair for storage class parameters. To see the storage class parameters in a storage template, run `ibmcloud sat storage template get`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3695,6 +3596,7 @@ Get the details of a Satellite storage class.
 ibmcloud sat storage config class get --class CLASS --config CONFIG [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-config-class-get-options}
 
@@ -3707,9 +3609,6 @@ ibmcloud sat storage config class get --class CLASS --config CONFIG [--output OU
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3735,6 +3634,7 @@ ibmcloud sat storage config class help
 ```
 
 
+
 #### Examples
 {: #storage-config-class-help-examples}
 
@@ -3757,6 +3657,7 @@ List the storage classes in a Satellite storage configuration
 ibmcloud sat storage config class ls --config CONFIG [--output OUTPUT] [-q] [--show-params]
 ```
 
+
 #### Command options
 {: #storage-config-class-ls-options}
 
@@ -3766,9 +3667,6 @@ ibmcloud sat storage config class ls --config CONFIG [--output OUTPUT] [-q] [--s
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-params`
 :    Include this option to list all storage class parameter details.
@@ -3796,6 +3694,7 @@ Create a Satellite storage configuration to install storage drivers in your clus
 ibmcloud sat storage config create --location LOCATION --name NAME --template-name NAME [--param PARAM ...] [-q] [--template-version VERSION]
 ```
 
+
 #### Command options
 {: #storage-config-create-options}
 
@@ -3808,9 +3707,6 @@ ibmcloud sat storage config create --location LOCATION --name NAME --template-na
 
 `-p`, `--param`
 :    Specify a `key=value` pair for configuration parameters. To see the configuration parameters in a storage template, run `ibmcloud sat storage template get`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--template-name`
 :    Specify the Satellite storage configuration template name. To list available storage configuration templates, run `ibmcloud sat storage template ls`.
@@ -3841,6 +3737,7 @@ Get the details of a Satellite storage configuration.
 ibmcloud sat storage config get --config CONFIG [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-config-get-options}
 
@@ -3850,9 +3747,6 @@ ibmcloud sat storage config get --config CONFIG [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3878,6 +3772,7 @@ ibmcloud sat storage config help
 ```
 
 
+
 #### Examples
 {: #storage-config-help-examples}
 
@@ -3900,6 +3795,7 @@ List the Satellite storage configurations in your IBM Cloud account.
 ibmcloud sat storage config ls [--location LOCATION] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-config-ls-options}
 
@@ -3909,9 +3805,6 @@ ibmcloud sat storage config ls [--location LOCATION] [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3937,6 +3830,7 @@ ibmcloud sat storage config param help
 ```
 
 
+
 #### Examples
 {: #storage-config-param-help-examples}
 
@@ -3959,6 +3853,7 @@ Set the configuration and secret parameters of a Satellite storage configuration
 ibmcloud sat storage config param set --config CONFIG (--param PARAM ...) [--apply] [-f] [-q]
 ```
 
+
 #### Command options
 {: #storage-config-param-set-options}
 
@@ -3974,9 +3869,6 @@ ibmcloud sat storage config param set --config CONFIG (--param PARAM ...) [--app
 
 `-p`, `--param`
 :    Specify a `key=value` pair for configuration parameters. To see the configuration parameters in a storage template, run `ibmcloud sat storage template get`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4001,6 +3893,7 @@ Apply the latest patch updates to a Satellite storage configuration. Patch updat
 ibmcloud sat storage config patch --config CONFIG [-f] [--include-assignments] [-q]
 ```
 
+
 Aliases: `ibmcloud sat upgrade`
 
 #### Command options
@@ -4015,9 +3908,6 @@ Aliases: `ibmcloud sat upgrade`
 
 `--include-assignments`
 :    Include this option to patch the assignments of the storage configuration to the latest configuration version.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4042,6 +3932,7 @@ Remove a Satellite storage configuration.
 ibmcloud sat storage config rm --config CONFIG [-f] [--include-assignments] [-q]
 ```
 
+
 #### Command options
 {: #storage-config-rm-options}
 
@@ -4054,9 +3945,6 @@ ibmcloud sat storage config rm --config CONFIG [-f] [--include-assignments] [-q]
 
 `--include-assignments`
 :    Include this option to remove the storage configuration as well as any associated assignments.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4082,6 +3970,7 @@ ibmcloud sat storage help
 ```
 
 
+
 #### Examples
 {: #storage-help-examples}
 
@@ -4104,6 +3993,7 @@ Get the details of a Satellite storage template
 ibmcloud sat storage template get --name NAME --version VERSION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-template-get-options}
 
@@ -4113,9 +4003,6 @@ ibmcloud sat storage template get --name NAME --version VERSION [--output OUTPUT
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the storage template version. To list available storage templates, run `ibmcloud sat storage template ls`.
@@ -4144,6 +4031,7 @@ ibmcloud sat storage template help
 ```
 
 
+
 #### Examples
 {: #storage-template-help-examples}
 
@@ -4166,12 +4054,6 @@ List the available Satellite storage templates.
 ibmcloud sat storage template ls [-q]
 ```
 
-#### Command options
-{: #storage-template-ls-options}
-
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4202,6 +4084,7 @@ Create a Satellite subscription for clusters. After you create the subscription,
 ibmcloud sat subscription create --config CONFIG (--group GROUP ...) --name NAME [-q] (--auth-required --gitref GITREF --gitref-type TYPE --path PATH --repository REPOSITORY | --version VERSION)
 ```
 
+
 #### Command options
 {: #subscription-create-options}
 
@@ -4226,9 +4109,6 @@ ibmcloud sat subscription create --config CONFIG (--group GROUP ...) --name NAME
 
 `--path`
 :    Provide the path to the repository files or release assets in the remote repository to use for the Satellite subscription. Strategy: GitOps.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--repository`
 :    Specify the URL of the remote repository to use for the subscription. Strategy: GitOps.
@@ -4267,15 +4147,13 @@ Get detailed information for a Satellite subscription.
 ibmcloud sat subscription get --subscription SUBSCRIPTION [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #subscription-get-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subscription`
 :    Enter the name or ID of a Satellite subscription. To find subscriptions, run `ibmcloud sat subscription ls`.
@@ -4304,6 +4182,7 @@ ibmcloud sat subscription help
 ```
 
 
+
 #### Examples
 {: #subscription-help-examples}
 
@@ -4325,6 +4204,7 @@ Show help
 ```sh
 ibmcloud sat subscription identity help
 ```
+
 
 
 #### Examples
@@ -4349,15 +4229,13 @@ Update the Satellite subscription to use your identity to manage resources.
 ibmcloud sat subscription identity set --subscription SUBSCRIPTION [-f] [-q]
 ```
 
+
 #### Command options
 {: #subscription-identity-set-options}
 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subscription`
 :    Specify the name or ID of a Satellite subscription. To list subscriptions, run `ibmcloud sat subscription ls`.
@@ -4385,6 +4263,7 @@ List all Satellite subscriptions in your IBM Cloud account.
 ibmcloud sat subscription ls [--cluster CLUSTER] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #subscription-ls-options}
 
@@ -4394,9 +4273,6 @@ ibmcloud sat subscription ls [--cluster CLUSTER] [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4421,15 +4297,13 @@ Remove a Satellite subscription. The Kubernetes resources are no longer deployed
 ibmcloud sat subscription rm --subscription SUBSCRIPTION [-f] [-q]
 ```
 
+
 #### Command options
 {: #subscription-rm-options}
 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subscription`
 :    Provide the name or ID of a Satellite subscription. To list subscriptions, run `ibmcloud sat subscription ls`.
@@ -4457,6 +4331,7 @@ Update a Satellite subscription.
 ibmcloud sat subscription update --subscription SUBSCRIPTION [-f] [--group GROUP] [--name NAME] [-q] (--auth-required --gitref GITREF --gitref-type TYPE --path PATH --repository REPOSITORY | --version VERSION)
 ```
 
+
 #### Command options
 {: #subscription-update-options}
 
@@ -4481,9 +4356,6 @@ ibmcloud sat subscription update --subscription SUBSCRIPTION [-f] [--group GROUP
 
 `--path`
 :    Indicate the path to the repository files or release assets in the remote repository to use for the Satellite subscription. Strategy: GitOps.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--repository`
 :    Provide the URL of the remote repository to use for the Satellite subscription. Strategy: GitOps.

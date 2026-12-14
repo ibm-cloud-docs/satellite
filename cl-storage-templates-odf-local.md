@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-11"
 
 
 keywords: change log, version history, odf-local
@@ -25,8 +25,26 @@ Review the version history for `odf-local`.
 {: shortdesc}
 
 
+## Version 4.22
+{: #cl-storage-templates-odf-local-4.22}
+
+
+### 10 December 2026, Version 4.22 - Revision 1
+{: #cl-storage-templates-odf-local-4.22-1}
+
+- Updates Go to version `1.26.11`.
+- ODF 4.22 initial release
+
+
 ## Version 4.21
 {: #cl-storage-templates-odf-local-4.21}
+
+
+### 10 December 2026, Version 4.21 - Revision 5
+{: #cl-storage-templates-odf-local-4.21-5}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
 
 
 ### 13 October 2026, Version 4.21 - Revision 3
@@ -52,6 +70,13 @@ Review the version history for `odf-local`.
 
 ## Version 4.20
 {: #cl-storage-templates-odf-local-4.20}
+
+
+### 10 December 2026, Version 4.20 - Revision 9
+{: #cl-storage-templates-odf-local-4.20-9}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
 
 
 ### 13 October 2026, Version 4.20 - Revision 7
@@ -105,6 +130,13 @@ Review the version history for `odf-local`.
 
 ## Version 4.19
 {: #cl-storage-templates-odf-local-4.19}
+
+
+### 10 December 2026, Version 4.19 - Revision 11
+{: #cl-storage-templates-odf-local-4.19-11}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
 
 
 ### 13 October 2026, Version 4.19 - Revision 9
@@ -172,6 +204,13 @@ Review the version history for `odf-local`.
 
 ## Version 4.18
 {: #cl-storage-templates-odf-local-4.18}
+
+
+### 10 December 2026, Version 4.18 - Revision 14
+{: #cl-storage-templates-odf-local-4.18-14}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
 
 
 ### 13 October 2026, Version 4.18 - Revision 12
@@ -260,6 +299,13 @@ Review the version history for `odf-local`.
 
 ## Version 4.17
 {: #cl-storage-templates-odf-local-4.17}
+
+
+### 10 December 2026, Version 4.17 - Revision 18
+{: #cl-storage-templates-odf-local-4.17-18}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
 
 
 ### 13 October 2026, Version 4.17 - Revision 16

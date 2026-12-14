@@ -3,7 +3,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-08-14"
+lastupdated: "2026-12-11"
 
 keywords: satellite, connector, agent, windows
 
@@ -306,14 +306,20 @@ After setting up an agent, you can create Endpoints and ACLs to manage access to
 ### Updating the agent on Windows
 {: #update-agent-windows}
 
-You can use the `update-service` command in the agent package to apply configuration changes to your agent. When you run the command, the agent is stopped, uninstalled, and reinstalled. Complete the following steps to update your agent.
+To update a Windows agent, uninstall the agent, update the config file, and install the agent again using the updated config file. The `update-service` command was removed in agent version 1.2.0. For more information, including how to update multiple agents on a single host, see [Updating a single Windows agent](/docs/satellite?topic=satellite-connector-multiple-windows-agent#update-single-agent) and [Updating multiple Windows agents](/docs/satellite?topic=satellite-connector-multiple-windows-agent#ma-update). Complete the following steps to update your agent.
 
 1. Before updating, review the changes in the [Connector Windows agent change log](/docs/satellite?topic=satellite-cl-connector-windows-agent) and check if the latest version is newer than your currently running agent.
 
-    You can find your current version number in the `version.txt` file inside the agent package for your currently running agent. If no `version.txt` file is found or your current version number is less than the latest version number, there is a newer version available for update.
+    You can find your current version number in the `version.txt` file inside the agent package for your currently running agent. If no `version.txt` file is found, your version is 1.1.6 or earlier. If your current version number is less than the latest version number, there is a newer version available for update.
     {: tip}
 
-1. If there is a newer agent version available and you would like to use it, download the latest version by following the instructions in [Step 1: Downloading the Connector agent files from the CLI](#windows-agent-download) before proceeding to the following steps.
+1. If there is a newer agent version available and you would like to use it, download the latest version by following the instructions in [Step 1: Downloading the Connector agent files from the CLI](#windows-agent-download) before proceeding to the following steps. Extract the new package to a different directory than your currently running agent.
+
+1. Uninstall the currently running agent by running the `uninstall` script in PowerShell from the directory of the agent that you want to remove. You must use the uninstall script that came with the agent that you want to remove.
+    ```txt
+    .\uninstall.ps1
+    ```
+    {: codeblock}
 
 1. Modify the configuration parameters in the `config.json` file.
 
@@ -341,9 +347,9 @@ You can use the `update-service` command in the agent package to apply configura
     ```
     {: codeblock}
 
-1. Run the `update-service` command in PowerShell.
+1. Install the agent again by running the `install` script in PowerShell from the directory of the new agent package.
     ```txt
-    .\update-service
+    .\install.ps1
     ```
     {: codeblock}
 

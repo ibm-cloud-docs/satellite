@@ -3,7 +3,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-27"
+lastupdated: "2026-12-11"
 
 keywords: satellite, hybrid, multicloud
 
@@ -338,7 +338,37 @@ To uninstall a single agent, run the following command.
 ## Updating a single Windows agent
 {: #update-single-agent}
 
-To update a Windows single Agent, uninstall the agent, update the config file, and install the agent again using the updated config file.
+To update a single Windows agent, uninstall the agent, update the config file, and install the agent again using the updated config file.
+
+The `update-service.ps1` script was removed in agent version 1.2.0. If you run `.\update-service` with a newer agent package, PowerShell returns a `CommandNotFoundException` error. Uninstalling and installing the agent again performs the same task.
+{: note}
+
+1. Before updating, review the changes in the [Connector Windows agent change log](/docs/satellite?topic=satellite-cl-connector-windows-agent) and check if the latest version is newer than your currently running agent. The directory where you installed the agent contains a `version.txt` file with the agent version. If the directory does not contain a `version.txt` file, the version is 1.1.6 or earlier.
+
+1. If a newer agent version is available and you want to use it, download, verify, and extract the latest agent package to a different directory than your currently running agent by following steps 1 - 3 in [Installing a single agent](#single-agents).
+
+1. In PowerShell, go to the directory of the agent that you want to remove, and run the uninstall script. You must use the uninstall script that came with the agent that you want to remove.
+
+    ```txt
+    .\uninstall.ps1
+    ```
+    {: codeblock}
+
+1. Update the `config.json` file of the agent package that you want to install, and enter your Connector details and any configuration changes. The `config.json` file must not contain a `SATELLITE_CONNECTOR_INSTANCE_NAME`.
+
+1. In PowerShell, go to the directory of the agent package that you want to install, and run the installation script.
+
+    ```txt
+    .\install.ps1
+    ```
+    {: codeblock}
+
+1. Verify that the agent is running.
+
+    ```txt
+    Get-Service 'SatelliteConnectorService'
+    ```
+    {: codeblock}
 
 
 ## FAQ

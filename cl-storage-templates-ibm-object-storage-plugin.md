@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-11"
 
 
 keywords: change log, version history, ibm-object-storage-plug-in
@@ -27,6 +27,15 @@ Review the version history for `ibm-object-storage-plugin`.
 
 ## Version 2.2
 {: #cl-storage-templates-ibm-object-storage-plugin-2.2}
+
+
+### 10 December 2026, Version 2.2 - Revision 45
+{: #cl-storage-templates-ibm-object-storage-plugin-2.2-45}
+
+- Resolves the following CVEs: [CVE-2026-8680](https://nvd.nist.gov/vuln/detail/cve-2026-8680){: external}, [CVE-2026-9581](https://nvd.nist.gov/vuln/detail/cve-2026-9581){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
+- Updates Go to version `1.27.4`.
+- Enforce the secret’s allowed_ns validation check when ibm.io/validate-bucket is no 
+- Support for RHCOS10 worker nodes
 
 
 ### 08 September 2026, Version 2.2 - Revision 43
