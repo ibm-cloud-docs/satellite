@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-16"
 
 
 keywords: change log, version history, ibm-object-storage-plug-in
@@ -162,7 +162,7 @@ Review the version history for `ibm-object-storage-plugin`.
 
 - Resolves the following CVEs: [CVE-2024-34158](https://nvd.nist.gov/vuln/detail/cve-2024-34158){: external}, [CVE-2024-34155](https://nvd.nist.gov/vuln/detail/cve-2024-34155){: external}, and [CVE-2024-34156](https://nvd.nist.gov/vuln/detail/cve-2024-34156){: external}.
 - Updates Go to version `1.22.7`.
-- Fixed mount issue with coreos9 roks 4.16 cluster 
+- Fixed mount issue with coreOS 9 on 4.16 clusters 
 - s3fs-fuse version updated to v1.94
 - Support for ubuntu24 SecureByDefault clusters
 
