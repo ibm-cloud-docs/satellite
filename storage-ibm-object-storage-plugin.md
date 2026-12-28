@@ -3,7 +3,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-28"
 
 keywords: satellite storage, satellite config, satellite configurations, cos, object storage, storage configuration, cloud object storage, IBM Cloud Object Storage, COS driver
 
@@ -122,7 +122,7 @@ Create the Kubernetes secret in your cluster that contains your service credenti
     ibmcloud target -g RESOURCE_GROUP
     ```
     {: pre}
-    
+
 1. Copy one of the following example command for the template version that you want to use. For more information about the command, see `ibmcloud sat storage config create` in the [command reference](/docs/satellite?topic=satellite-satellite-cli-reference#storage-config-create-cli).
 
 

@@ -3,12 +3,12 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-28"
 
 
 keywords: change log, version history, ibm-object-storage-plug-in
 
-subcollection: {[subcollection]}
+subcollection: satellite
 
 ---
 
