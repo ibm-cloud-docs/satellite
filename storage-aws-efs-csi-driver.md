@@ -3,7 +3,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-28"
 
 keywords: satellite storage, satellite config, satellite configurations, aws, efs, file storage, Amazon Elastic File System, cloud storage, satellite clusters
 
@@ -97,7 +97,7 @@ To use the AWS EFS storage template, complete the following tasks:
     ibmcloud target -g RESOURCE_GROUP
     ```
     {: pre}
-    
+
 1. Copy one of the following example command for the template version that you want to use. For more information about the command, see `ibmcloud sat storage config create` in the [command reference](/docs/satellite?topic=satellite-satellite-cli-reference#storage-config-create-cli).
 
 

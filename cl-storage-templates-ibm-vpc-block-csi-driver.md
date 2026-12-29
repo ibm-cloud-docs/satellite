@@ -3,12 +3,12 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-28"
 
 
 keywords: change log, version history, ibm-vpc-block-csi-driver
 
-subcollection: {[subcollection]}
+subcollection: satellite
 
 ---
 

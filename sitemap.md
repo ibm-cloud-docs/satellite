@@ -3,7 +3,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-16"
 
 keywords: satellite, sitemap, IBM Cloud satellite, getting started, data, cloud
 subcollection: satellite
@@ -3022,6 +3022,8 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 
 [CLI change log](/docs/satellite?topic=satellite-cs_cli_changelog#cs_cli_changelog)
 
+* [Version v1.0.907](/docs/satellite?topic=satellite-cs_cli_changelog#cli-01907)
+
 * [Version v1.0.905](/docs/satellite?topic=satellite-cs_cli_changelog#cli-01905)
 
 * [Version v1.0.904](/docs/satellite?topic=satellite-cs_cli_changelog#cli-01904)
@@ -4318,7 +4320,7 @@ Learn how to navigate the {{site.data.keyword.satellitelong_notm}} documentation
 {: #sitemap_troubleshooting}
 
 
-[Monitoring status best practices](/docs/satellite?topic=satellite-best-practices#best-practices)
+[Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows](/docs/satellite?topic=satellite-best-practices#best-practices)
 
 * [Check for upcoming maintenance windows](/docs/satellite?topic=satellite-best-practices#monbp-checmaintwin)
 

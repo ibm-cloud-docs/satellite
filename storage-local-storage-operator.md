@@ -3,7 +3,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-28"
 
 keywords: satellite storage, local file storage, local block storage satellite config, satellite configurations,
 
@@ -80,7 +80,7 @@ You cannot scope {{site.data.keyword.satelliteshort}} storage service to resourc
     ibmcloud target -g RESOURCE_GROUP
     ```
     {: pre}
-    
+
 1. Copy one of the following example command for the template version that you want to use. For more information about the command, see `ibmcloud sat storage config create` in the [command reference](/docs/satellite?topic=satellite-satellite-cli-reference#storage-config-create-cli).
 
 

@@ -3,12 +3,12 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-28"
 
 
 keywords: change log, version history, netapp-ontap-san
 
-subcollection: {[subcollection]}
+subcollection: satellite
 
 ---
 
